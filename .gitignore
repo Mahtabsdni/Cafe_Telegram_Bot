@@ -1,0 +1,13 @@
+SRC/base.py
+.env
+
+.venv/
+
+pycache/
+*.pyc 
+
+.idea/
+.vscode
+
+media/2026_07_27_20_47_IMG_9478.JPG
+media/جبر.pdf
